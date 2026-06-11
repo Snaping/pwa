@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /d/WorkSpace/Agent/MultiSoloSpace/611/pwa -not -path */.git/* -not -path */node_modules/* -type f)",
+      "Bash(npx:*)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/)",
+      "Bash(/d/setup/python3144/python -m http.server 3000)",
+      "Bash(curl -s http://localhost:3000/)",
+      "Bash(curl -s http://localhost:3000/manifest.json)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code} %{size_download}bytes\" http://localhost:3000/js/db.js)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code} %{size_download}bytes\" http://localhost:3000/js/app.js)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code} %{size_download}bytes\" http://localhost:3000/sw.js)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code} %{size_download}bytes\" http://localhost:3000/css/style.css)",
+      "Bash(node --check /d/WorkSpace/Agent/MultiSoloSpace/611/pwa/public/js/db.js)",
+      "Bash(node --check /d/WorkSpace/Agent/MultiSoloSpace/611/pwa/public/js/markdown.js)",
+      "Bash(node --check /d/WorkSpace/Agent/MultiSoloSpace/611/pwa/public/js/sync.js)",
+      "Bash(node --check /d/WorkSpace/Agent/MultiSoloSpace/611/pwa/public/js/search.js)",
+      "Bash(node --check /d/WorkSpace/Agent/MultiSoloSpace/611/pwa/public/js/app.js)"
+    ]
+  }
+}

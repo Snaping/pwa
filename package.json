@@ -1,0 +1,10 @@
+{
+  "name": "notes-pwa",
+  "version": "1.0.0",
+  "description": "Offline-first note-taking PWA with Markdown, tags, search, bidirectional links, and sync",
+  "private": true,
+  "scripts": {
+    "dev": "npx http-server public -p 3000 -c-1 --cors -o",
+    "start": "npx serve public -l 3000"
+  }
+}
